@@ -66,7 +66,7 @@ PySide6>=6.11.1,<6.12
 # tests/test_pypdf_ceiling.py, once the frozen builds and the snap have
 # been tested with 7.x and the suite passes with it. Until then, close
 # by hand any Dependabot PR that widens it.
-pypdf>=6.21.4,<7
+pypdf>=7.3.1,<8
 # GHSA-537c-gmf6-5ccf: signature verification bypass in legacy OpenSSL
 # providers fixed in 48.0.1, and PYSEC-2026-3552 / CVE-2026-69247
 # (Bleichenbacher oracle in PKCS#7 EnvelopedData decryption, introduced
