@@ -52,6 +52,6 @@ ruff>=0.16.10
 # a FAILURE where the test looks a fixture up at run time
 # (request.getfixturevalue). Those six files,
 # run with -p no:pytest-qt on 2026-11-08: 156 errors and 14 failures.
-pytest>=9.1.1
+pytest>=9.2.0
 pytest-qt>=4.5.0
 coverage>=7.16.2
